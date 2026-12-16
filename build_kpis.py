@@ -27,10 +27,10 @@ def fmt(v):
     return str(v).replace('.', ',')
 
 # Toutes les valeurs connues (passées et présentes) à remplacer
-EXPERTISE_VALS = ['98,2', '98.2', '98,5', '98.5', '98,0', '98.0', '96,1', '96.1', '96,2', '96.2']
-UTILITE_VALS   = ['84,6', '84.6', '87,2', '87.2', '87,6', '87.6', '91,3', '91.3', '91,8', '91.8']
-STAGIAIRES_VALS = ['46', '51', '61', '72', '83']
-SESSIONS_VALS   = ['5', '6', '7', '10', '11']
+EXPERTISE_VALS = ['98,2', '98.2', '98,5', '98.5', '98,0', '98.0', '96,1', '96.1', '96,2', '96.2', '96,0', '96.0']
+UTILITE_VALS   = ['84,6', '84.6', '87,2', '87.2', '87,6', '87.6', '91,3', '91.3', '91,8', '91.8', '92,7', '92.7']
+STAGIAIRES_VALS = ['46', '51', '61', '72', '83', '120']
+SESSIONS_VALS   = ['5', '6', '7', '10', '11', '17']
 
 def fix_html(content):
     # Expertise /100
@@ -73,7 +73,7 @@ def fix_html(content):
         content = re.sub(r'(<div class="bilan-num"[^>]*>)[\d,]+(</div>\s*<div class="bilan-label"[^>]*>' + label + ')',
                          lambda m, v=val: f'{m.group(1)}{fmt(v)}{m.group(2)}', content)
     # Période
-    for old_p in ('Mars–Sept. 2026', 'Mars → Sept. 2026', 'Mars-Sept. 2026'):
+    for old_p in ('Mars–Sept. 2026', 'Mars → Sept. 2026', 'Mars-Sept. 2026', 'Mars–Nov. 2026', 'Mars → Nov. 2026', 'Mars-Nov. 2026'):
         sep = '–' if '–' in old_p else (' → ' if '→' in old_p else '-')
         content = content.replace(old_p, PERIODE.replace('–', sep))
     content = content.replace('Mars–Juin 2026', PERIODE)

@@ -1,6 +1,6 @@
 {
   "_comment": "SOURCE UNIQUE — modifier ce fichier puis lancer : python3 build_kpis.py",
-  "_mise_a_jour": "2026-12-09",
+  "_mise_a_jour": "2026-12-16",
   "_definitions": {
     "sessions": "Nombre de sessions Cegos ayant fait l'objet d'une évaluation officielle",
     "stagiaires": "Nombre total de stagiaires inscrits sur l'ensemble des sessions évaluées",
@@ -12,15 +12,15 @@
     "score_objectifs": "Moyenne des scores 'Prise en compte des objectifs' par session"
   },
   "cegos": {
-    "sessions": 11,
-    "stagiaires": 83,
-    "repondants": 53,
-    "score_utilite_moyen": 91.8,
-    "score_expertise": 96.2,
-    "score_echanges": 93.5,
-    "score_variete": 90.4,
-    "score_objectifs": 85.0,
-    "periode": "Mars–Nov. 2026",
+    "sessions": 17,
+    "stagiaires": 120,
+    "repondants": 73,
+    "score_utilite_moyen": 92.7,
+    "score_expertise": 96.0,
+    "score_echanges": 93.8,
+    "score_variete": 91.0,
+    "score_objectifs": 87.2,
+    "periode": "Mars–Déc. 2026",
     "sessions_detail": [
       {
         "client": "UCPA Sport Vacances",
@@ -145,6 +145,54 @@
         "_note": "Autorisation citation publique à demander"
       },
       {
+        "client": "INTER distanciel",
+        "date": "2026-09-30",
+        "type": "INTER",
+        "stagiaires": 6,
+        "repondants": 6,
+        "score_utilite": 94,
+        "score_expertise": 94,
+        "score_echanges": 100,
+        "score_variete": 94,
+        "score_objectifs": 89
+      },
+      {
+        "client": "Synergie",
+        "date": "2026-10-05",
+        "type": "INTRA",
+        "stagiaires": 8,
+        "repondants": 3,
+        "score_utilite": 100,
+        "score_expertise": 100,
+        "score_echanges": 100,
+        "score_variete": 100,
+        "score_objectifs": 100
+      },
+      {
+        "client": "Paris INTER Optimiser les répons",
+        "date": "2026-10-07",
+        "type": "INTER",
+        "stagiaires": 9,
+        "repondants": 5,
+        "score_utilite": 80,
+        "score_expertise": 80,
+        "score_echanges": 67,
+        "score_variete": 67,
+        "score_objectifs": 67
+      },
+      {
+        "client": "INTER Paris",
+        "date": "2026-11-04",
+        "type": "INTER",
+        "stagiaires": 4,
+        "repondants": 1,
+        "score_utilite": 100,
+        "score_expertise": 100,
+        "score_echanges": 100,
+        "score_variete": 100,
+        "score_objectifs": 100
+      },
+      {
         "client": "Ever Team Software",
         "date": "2026-11-23",
         "type": "INTRA",
@@ -155,6 +203,30 @@
         "score_echanges": 97,
         "score_variete": 97,
         "score_objectifs": 97
+      },
+      {
+        "client": "INTER Rennes",
+        "date": "2026-11-30",
+        "type": "INTER",
+        "stagiaires": 3,
+        "repondants": 1,
+        "score_utilite": 100,
+        "score_expertise": 100,
+        "score_echanges": 100,
+        "score_variete": 100,
+        "score_objectifs": 100
+      },
+      {
+        "client": "Starway",
+        "date": "2026-12-03",
+        "type": "INTRA",
+        "stagiaires": 7,
+        "repondants": 4,
+        "score_utilite": 92,
+        "score_expertise": 100,
+        "score_echanges": 100,
+        "score_variete": 92,
+        "score_objectifs": 92
       }
     ]
   }
