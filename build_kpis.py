@@ -27,10 +27,10 @@ def fmt(v):
     return str(v).replace('.', ',')
 
 # Toutes les valeurs connues (passées et présentes) à remplacer
-EXPERTISE_VALS = ['98,2', '98.2', '98,5', '98.5', '98,0', '98.0', '96,1', '96.1', '96,2', '96.2', '96,0', '96.0']
-UTILITE_VALS   = ['84,6', '84.6', '87,2', '87.2', '87,6', '87.6', '91,3', '91.3', '91,8', '91.8', '92,7', '92.7']
-STAGIAIRES_VALS = ['46', '51', '61', '72', '83', '120']
-SESSIONS_VALS   = ['5', '6', '7', '10', '11', '17']
+EXPERTISE_VALS = ['98,2', '98.2', '98,5', '98.5', '98,0', '98.0', '96,1', '96.1', '96,2', '96.2', '96,0', '96.0', '95,4', '95.4']
+UTILITE_VALS   = ['84,6', '84.6', '87,2', '87.2', '87,6', '87.6', '91,3', '91.3', '91,8', '91.8', '92,7', '92.7', '91,9', '91.9']
+STAGIAIRES_VALS = ['46', '51', '61', '72', '83', '120', '132']
+SESSIONS_VALS   = ['5', '6', '7', '10', '11', '17', '19']
 
 def fix_html(content):
     # Expertise /100
@@ -42,8 +42,8 @@ def fix_html(content):
         content = content.replace(v, fmt(UTILITE))
     # Stagiaires (contexte)
     for v in STAGIAIRES_VALS:
-        content = content.replace(f'{v} stagiaires', f'{STAGIAIRES} stagiaires')
-        content = content.replace(f'{v} apprenants', f'{STAGIAIRES} apprenants')
+        content = re.sub(rf'(?<!\d){v} stagiaires', f'{STAGIAIRES} stagiaires', content)
+        content = re.sub(rf'(?<!\d){v} apprenants', f'{STAGIAIRES} apprenants', content)
         content = content.replace(f'>{v}<\n          <div class="hstat-label">stagiaires',
                                   f'>{STAGIAIRES}<\n          <div class="hstat-label">stagiaires')
         content = content.replace(f'>{v}<\n          <div class="score-small-label">Stagiaires',
@@ -52,9 +52,8 @@ def fix_html(content):
                                   f'>{STAGIAIRES}<\n      <div style="font-size:0.72rem;color:rgba(255,255,255,0.4);">Apprenants')
     # Sessions
     for v in SESSIONS_VALS:
-        content = content.replace(f'{v} sessions', f'{SESSIONS} sessions')
-        content = content.replace(f'{v} session', f'{SESSIONS} session')
-        content = content.replace(f'Moyenne sur {v} sessions', f'Moyenne sur {SESSIONS} sessions')
+        # (?<!\d) : évite de remplacer le « 7 » de « 17 sessions »
+        content = re.sub(rf'(?<!\d){v} session', f'{SESSIONS} session', content)
         content = content.replace(f'>{v}<\n          <div class="hstat-label">sessions',
                                   f'>{SESSIONS}<\n          <div class="hstat-label">sessions')
         content = content.replace(f'>{v}<\n          <div class="score-small-label">Sessions',

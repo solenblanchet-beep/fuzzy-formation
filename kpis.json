@@ -1,6 +1,6 @@
 {
   "_comment": "SOURCE UNIQUE — modifier ce fichier puis lancer : python3 build_kpis.py",
-  "_mise_a_jour": "2026-12-16",
+  "_mise_a_jour": "2026-12-21",
   "_definitions": {
     "sessions": "Nombre de sessions Cegos ayant fait l'objet d'une évaluation officielle",
     "stagiaires": "Nombre total de stagiaires inscrits sur l'ensemble des sessions évaluées",
@@ -12,13 +12,13 @@
     "score_objectifs": "Moyenne des scores 'Prise en compte des objectifs' par session"
   },
   "cegos": {
-    "sessions": 17,
-    "stagiaires": 120,
-    "repondants": 73,
-    "score_utilite_moyen": 92.7,
-    "score_expertise": 96.0,
+    "sessions": 19,
+    "stagiaires": 132,
+    "repondants": 80,
+    "score_utilite_moyen": 91.9,
+    "score_expertise": 95.4,
     "score_echanges": 93.8,
-    "score_variete": 91.0,
+    "score_variete": 91.3,
     "score_objectifs": 87.2,
     "periode": "Mars–Déc. 2026",
     "sessions_detail": [
@@ -227,6 +227,30 @@
         "score_echanges": 100,
         "score_variete": 92,
         "score_objectifs": 92
+      },
+      {
+        "client": "INTER Lyon",
+        "date": "2026-12-07",
+        "type": "INTER",
+        "stagiaires": 9,
+        "repondants": 5,
+        "score_utilite": 87,
+        "score_expertise": 80,
+        "score_echanges": 87,
+        "score_variete": 87,
+        "score_objectifs": 73
+      },
+      {
+        "client": "INTER Aix-en-Provence",
+        "date": "2026-12-10",
+        "type": "INTER",
+        "stagiaires": 3,
+        "repondants": 2,
+        "score_utilite": 83,
+        "score_expertise": 100,
+        "score_echanges": 100,
+        "score_variete": 100,
+        "score_objectifs": 100
       }
     ]
   }
